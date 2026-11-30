@@ -1,0 +1,69 @@
+{
+  "origin": "https://bakerynearme.pages.dev",
+  "siteName": "Bakeries Near Me",
+  "slug": "bakery-ordering-and-food-freshness-guide",
+  "categoryLabel": "bakery",
+  "kicker": "Bakery products and custom orders",
+  "title": "Choosing a Bakery Near You: Freshness, Ingredients, Allergens and Cake Orders",
+  "description": "Compare nearby bakeries with checks for freshness, ingredients, allergens, custom cake orders, packaging and storage.",
+  "intro": "A bakery listing can help you find bread, pastries and custom cakes, but product availability and preparation details change. Ask about the preparation date, ingredients, allergen handling and collection time before placing a special order.",
+  "guideCardTitle": "Bakery guide: freshness, ingredients and custom cakes",
+  "guideCardDescription": "Know what to ask before buying baked goods or placing a cake order.",
+  "sections": [
+    {
+      "heading": "Check product freshness and storage",
+      "body": "Bread, pastries, cream cakes and packaged baked goods have different storage needs. Look for clean display cases, covered products and clear packaging information. Ask when a perishable item was prepared and how it should be stored, especially if it will be transported or served later.",
+      "points": [
+        "Ask for preparation or packing date where relevant.",
+        "Check the product label and storage instructions.",
+        "Use insulated packaging for chilled items when travelling.",
+        "Avoid products with damaged packaging or visible spoilage."
+      ]
+    },
+    {
+      "heading": "Ask about allergens and ingredients",
+      "body": "Baked goods may contain wheat, milk, eggs, nuts, sesame, soy or other allergens. Recipes and shared equipment vary between bakeries. If an allergy matters, ask about the exact item and possible cross-contact. Do not assume a product is allergen-free unless the bakery can confirm its preparation process.",
+      "points": [
+        "Ask about ingredients for the exact product and batch.",
+        "Check for nuts, milk, eggs, gluten, sesame or other relevant allergens.",
+        "Ask about shared trays, mixers and preparation surfaces.",
+        "Keep ingredient labels when buying packaged goods."
+      ]
+    },
+    {
+      "heading": "Place a custom cake order clearly",
+      "body": "For a custom cake, confirm size, flavour, filling, icing, design, message spelling, collection time and total price. Ask whether the displayed image is an example or a guaranteed design. Agree on deposit, cancellation and transport conditions, and collect the cake with enough time for safe storage before serving.",
+      "points": [
+        "Confirm serving size and cake dimensions.",
+        "Provide the exact message and spelling in writing.",
+        "Agree the design, price, deposit and collection time.",
+        "Ask how to transport and store the finished cake."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I check if bakery items are fresh?",
+      "a": "Ask when the product was prepared, inspect the packaging and display hygiene, and follow the bakery's storage advice. Appearance alone cannot guarantee safety."
+    },
+    {
+      "q": "How do I order a custom cake?",
+      "a": "Confirm size, flavour, filling, design, message, collection time, full price and deposit terms in writing before paying."
+    },
+    {
+      "q": "Can a bakery guarantee a nut-free cake?",
+      "a": "Ask about ingredients and cross-contact in the preparation area. If the bakery cannot confirm a safe process, do not assume the cake is suitable for a serious allergy."
+    },
+    {
+      "q": "How should I store a cream cake?",
+      "a": "Follow the bakery's product-specific storage and use-by instructions. Ask how long the cake can safely remain out during transport and serving."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Food Safety and Standards Authority of India",
+      "url": "https://www.fssai.gov.in/",
+      "note": "Food safety regulations and consumer information."
+    }
+  ]
+}
