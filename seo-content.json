@@ -65,5 +65,66 @@
       "url": "https://www.fssai.gov.in/",
       "note": "Food safety regulations and consumer information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "bakery-freshness-ingredients-allergens-and-custom-order-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bakery",
+      "title": "Buying from a Bakery: Freshness, Ingredients, Allergens and Custom Orders",
+      "description": "A useful bakery guide covering freshness, ingredient and allergen questions, storage, custom orders and collection timing.",
+      "intro": "A bakery listing helps you find a shop, but it does not confirm today's stock, ingredients or custom-order availability. Ask about preparation and collection timing, especially for celebration cakes, dietary needs or products that need careful storage.",
+      "sections": [
+        {
+          "heading": "Check freshness and product handling",
+          "body": "Choose products that are stored and displayed appropriately for their type. Ask when an item was prepared and how it should be stored after purchase. Cream-filled, chilled or perishable products may need prompt refrigeration, so plan the journey and consumption accordingly.",
+          "points": [
+            "Ask when a product was prepared if freshness matters.",
+            "Check display and packaging condition before purchase.",
+            "Follow the bakery's storage advice for perishable items."
+          ]
+        },
+        {
+          "heading": "Ask about ingredients and allergens",
+          "body": "Product names and display labels may not describe every ingredient or cross-contact risk. If you have an allergy or dietary restriction, ask staff for ingredient information and how products are handled. Do not assume a product is safe based only on a flavour name or decoration.",
+          "points": [
+            "Ask for ingredient information when needed.",
+            "Discuss allergen cross-contact directly with staff.",
+            "Avoid products when the bakery cannot provide information you need for safety."
+          ]
+        },
+        {
+          "heading": "Confirm custom orders and collection",
+          "body": "For a custom cake or bulk order, confirm size, flavour, design, message, price, deposit, cancellation terms and collection time in writing. Check the finished order before leaving and keep the receipt. For delivery, verify the destination and how the product will be protected in transit.",
+          "points": [
+            "Confirm design, size, price and collection time in writing.",
+            "Ask about deposits and changes or cancellation terms.",
+            "Check packaging and order details at collection."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a bakery listing show what is freshly available today?",
+          "a": "Usually not. Daily stock changes. Contact the bakery for current items and collection timing."
+        },
+        {
+          "q": "How do I check whether a bakery item contains an allergen?",
+          "a": "Ask staff for ingredient details and cross-contact information. Do not rely only on a product name or display label."
+        },
+        {
+          "q": "What should I confirm for a custom cake?",
+          "a": "Confirm size, flavour, decoration, message, price, deposit, collection or delivery time and cancellation terms."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Food Safety and Standards Authority of India",
+          "url": "https://www.fssai.gov.in/",
+          "note": "Official food-safety information."
+        }
+      ]
+    }
   ]
 }
